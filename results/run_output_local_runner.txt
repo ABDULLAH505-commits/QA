@@ -1,0 +1,83 @@
+PASS | TC-N1-01 N1: a prerequisite refusal message names the missing prerequisite
+PASS | TC-N1-02 N1: a capacity refusal message mentions the section is full
+PASS | TC-N1-03 N1: a repeat refusal message names the course and the grade
+PASS | TC-N1-04 N1: a duplicate-section refusal tells the student they are already registered
+FAIL | TC-ORD-01 Spec s5: when R1 and R4 are both broken, the credit-limit rule (earlier) is reported | java.lang.AssertionError: expected: <R1-CREDIT-LIMIT> but was: <R4-TIME-CONFLICT>
+FAIL | TC-R1-01 R1.1 BVA: 15+3=18 is within the standard limit | java.lang.AssertionError: expected: <false> but was: <true>
+PASS | TC-R1-02 R1.1 BVA: 16+3=19 exceeds the standard limit
+PASS | TC-R1-03 R1.1 BVA: 14+3=17 is within the standard limit
+FAIL | TC-R1-04 R1.2 BVA: 9+3=12 is within the warning limit | java.lang.AssertionError: expected: <false> but was: <true>
+PASS | TC-R1-05 R1.2 BVA: 10+3=13 exceeds the warning limit
+PASS | TC-R1-06 R1.2 BVA: 8+3=11 is within the warning limit
+FAIL | TC-R1-07 R1.3 BVA: 18+3=21 is within the graduating limit | java.lang.AssertionError: expected: <false> but was: <true>
+PASS | TC-R1-08 R1.3 BVA: 19+3=22 exceeds the graduating limit
+PASS | TC-R1-09 R1.3 BVA: 17+3=20 is within the graduating limit
+PASS | TC-R1-10 R1.2 BVA: GPA 1.99 is on warning, limit 12
+PASS | TC-R1-11 R1.2 BVA: GPA exactly 2.00 is not on warning, limit 18
+PASS | TC-R1-12 R1.2 BVA: GPA 2.01 gets the standard limit 18
+PASS | TC-R1-13 R1.3/R1.4 BVA: 21 credits remaining (113 done) is graduating, limit 21
+PASS | TC-R1-14 R1.3/R1.4 BVA: 22 credits remaining (112 done) is not graduating, limit 18
+PASS | TC-R1-15 R1.3/R1.4 BVA: 20 credits remaining (114 done) is graduating, limit 21
+PASS | TC-R1-16 R1.2/R1.3 ASSUMPTION A-01: warning + graduating student gets 12 (R1.2 prevails)
+FAIL | TC-R1-17 R1.1 system: standard student can build a schedule of exactly 18 credits | java.lang.AssertionError: expected: <18> but was: <15>
+PASS | TC-R1-18 R1.1 system: the 19th credit hour is refused for a standard student
+FAIL | TC-R1-19 R1.2 system: warning student can reach exactly 12 credits | java.lang.AssertionError: expected: <12> but was: <9>
+FAIL | TC-R1-20 R1.3 system: graduating student can reach exactly 21 credits | java.lang.AssertionError: expected: <21> but was: <18>
+PASS | TC-R1-21 R1.3 system: the 22nd credit hour is refused for a graduating student
+PASS | TC-R2-01 R2.1: no prerequisites means the course is open
+PASS | TC-R2-02 R2.2 BVA: grade D (lowest pass) satisfies a prerequisite
+PASS | TC-R2-03 R2.2 BVA: grade F does not satisfy a prerequisite
+PASS | TC-R2-04 R2.1: a prerequisite never taken is not satisfied
+FAIL | TC-R2-05 R2.1: with two prerequisites, passing only the first is not enough | java.lang.AssertionError: expected: <false> but was: <true>
+PASS | TC-R2-06 R2.1: with two prerequisites, passing only the second is not enough
+PASS | TC-R2-07 R2.1: with two prerequisites, passing both is accepted
+FAIL | TC-R2-08 R2.1 system: Abdullah (has IS1130, lacks CS1242) cannot register in IS1220-01 | java.lang.AssertionError: expected: <false> but was: <true>
+PASS | TC-R2-09 R2.1 system: Abdullah cannot register in IS1474-01 (IS1220 not completed)
+PASS | TC-R3-01 R3.1/R3.2 BVA: the last seat (29 of 30 taken) can be taken
+PASS | TC-R3-02 R3.1/R3.2 BVA: a section with 30 of 30 seats taken refuses the next student
+PASS | TC-R3-03 R3.3: dropping returns the seat immediately
+PASS | TC-R3-04 R3.3: a seat freed by a drop can be taken by another student
+FAIL | TC-R3-05 R3.2: a registration refused for a time clash must not consume a seat | java.lang.AssertionError: expected: <29> but was: <30>
+FAIL | TC-R3-06 R3.1: after a refused clash, the last seat is still available to others | java.lang.AssertionError: expected: <true> but was: <false>
+FAIL | TC-R3-07 R3.1: a registration refused for the credit limit must not consume a seat | java.lang.AssertionError: expected: <3> but was: <5>
+PASS | TC-R4-01 R4.2 EP: same times on different days do not conflict
+FAIL | TC-R4-02 R4.2 BVA: end minute equals start minute (touching) does not conflict | java.lang.AssertionError: expected: <false> but was: <true>
+FAIL | TC-R4-03 R4.2 BVA: touching in the other order does not conflict | java.lang.AssertionError: expected: <false> but was: <true>
+PASS | TC-R4-04 R4.2 BVA: a one-minute overlap conflicts
+PASS | TC-R4-05 R4.2 BVA: a one-minute gap does not conflict
+PASS | TC-R4-06 R4.2 EP: identical sessions conflict
+PASS | TC-R4-07 R4.2 EP: one session fully inside another conflicts
+PASS | TC-R4-08 R4.2 EP: far-apart sessions on the same day do not conflict
+FAIL | TC-R4-09 R4.1 system: IS1382-01 then IS1341-01 (touch at 10:50) are both accepted | java.lang.AssertionError: expected: <true> but was: <false>
+PASS | TC-R4-10 R4.1 system: a genuinely clashing section is refused with the timetable rule
+PASS | TC-R4-11 R4.1: a clash on any one of several meeting slots is detected
+PASS | TC-R5-01 R5.1 BVA: add is open on the first day of term
+PASS | TC-R5-02 R5.1 BVA: add is closed the day before term starts
+PASS | TC-R5-03 R5.1 BVA: add is open on the add deadline itself
+PASS | TC-R5-04 R5.1 BVA: add is closed the day after the add deadline
+PASS | TC-R5-05 R5.2 BVA: drop is open on the drop deadline itself
+PASS | TC-R5-06 R5.2 BVA: drop is closed the day after the drop deadline
+PASS | TC-R5-07 R5.2 BVA: drop is closed the day before term starts
+FAIL | TC-R5-08 R5.2 / Definitions: a term spanning two calendar years keeps drop open in December | java.lang.AssertionError: expected: <true> but was: <false>
+PASS | TC-R5-09 R5.2: a two-year term still closes the day after its drop deadline
+PASS | TC-R5-10 R5.1 system: registering after the add deadline is refused with the window rule
+PASS | TC-R6-01 R6.1 BVA: a course passed with B may not be repeated
+PASS | TC-R6-02 R6.1 BVA: a course passed with C (the threshold) may not be repeated
+FAIL | TC-R6-03 R6.1 BVA: a course passed with C+ (better than C) may not be repeated | java.lang.AssertionError: expected: <true> but was: <false>
+PASS | TC-R6-04 R6.2 BVA: a course passed with D+ may be repeated
+PASS | TC-R6-05 R6.2 BVA: a course passed with D may be repeated
+PASS | TC-R6-06 R6.1 EP: a course never taken is not blocked
+PASS | TC-R6-07 R6.1 BVA: A+ is C-or-better and blocked
+FAIL | TC-R6-08 R6.1 system: Nawaf (IS1341 passed with C+) is refused IS1341-01 as a repeat | java.lang.AssertionError: expected: <R6-REPEAT> but was: <OK>
+PASS | TC-R6-09 R6.2 system: Turki (IS1200 passed with D) may register in IS1200 again
+PASS | TC-R7-01 R7.2 system: registering twice in the same section is refused
+PASS | TC-R7-02 R7.1 system: two sections of the same course are refused (no time clash)
+PASS | TC-R7-03 R7.1 system: the refused second section does not enter the schedule
+FAIL | TC-E2E-01 R1.1: Sara builds a legal schedule of exactly 18 credits through the web interface | java.lang.AssertionError: expected: <true> but was: <false>
+FAIL | TC-E2E-02 R4.2: touching sections IS1382-01 and IS1341-01 are accepted through the interface | java.lang.AssertionError: expected: <true> but was: <false>
+FAIL | TC-E2E-03 N1: a refusal shown to the student says which requirement was not met | java.lang.AssertionError: expected: <false> but was: <true>
+FAIL | TC-E2E-04 N1: a prerequisite refusal in the interface names the missing course | java.lang.AssertionError: expected: <true> but was: <false>
+PASS | TC-E2E-05 R3.3: dropping through the interface updates the seat count shown to students
+PASS | TC-E2E-06 N2: a registration attempt is answered within two seconds
+PASS | TC-E2E-07 R1: the schedule page shows the correct credit limit for a warning student
+TOTAL 82 PASS 60 FAIL 22
