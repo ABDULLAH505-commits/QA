@@ -1,0 +1,27 @@
+PASS | AI-01 standard student with zero credits may add 3
+PASS | AI-02 standard student with 3 credits may add 3
+PASS | AI-03 standard student with 6 credits may add 3
+PASS | AI-04 standard student with 9 credits may add 3
+PASS | AI-05 standard student with 12 credits may add 3
+FAIL | AI-06 standard student with 15 credits may add 3 (total 18) | java.lang.AssertionError: expected: <false> but was: <true>
+PASS | AI-07 standard student with 18 credits may not add 3
+PASS | AI-08 standard student with 20 credits may not add 3
+PASS | AI-09 standard student with 24 credits may not add 3
+PASS | AI-10 standard student adding 4 credits to 12 is allowed
+PASS | AI-11 standard student adding 2 credits to 12 is allowed
+PASS | AI-12 warning student with 0 credits may add 3
+PASS | AI-13 warning student with 3 credits may add 3
+PASS | AI-14 warning student with 6 credits may add 3
+PASS | AI-15 warning student with 12 credits may not add 3
+PASS | AI-16 warning student with 15 credits may not add 3
+PASS | AI-17 graduating student with 15 credits may add 3
+FAIL | AI-18 graduating student with 18 credits may add 3 (total 21) | java.lang.AssertionError: expected: <false> but was: <true>
+PASS | AI-19 graduating student with 21 credits may not add 3
+PASS | AI-20 graduating student with 24 credits may not add 3
+PASS | AI-21 student with GPA 3.5 gets limit 18
+PASS | AI-22 student with GPA 2.5 gets limit 18
+PASS | AI-23 student with GPA 1.5 gets limit 12
+PASS | AI-24 student with GPA 1.0 gets limit 12
+PASS | AI-25 graduating student (120 completed) gets limit 21
+PASS | AI-26 student with 80 completed credits is not graduating, limit 18
+TOTAL 26 PASS 24 FAIL 2
