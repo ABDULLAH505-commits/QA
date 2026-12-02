@@ -1,0 +1,409 @@
+Registration system running at http://localhost:59620
+Term: First Semester 1448 (2026-27)   today: 2026-08-30
+Registration system running at http://localhost:59622
+Term: First Semester 1448 (2026-27)   today: 2026-08-30
+Registration system running at http://localhost:59624
+Term: First Semester 1448 (2026-27)   today: 2026-08-30
+Registration system running at http://localhost:59626
+Term: First Semester 1448 (2026-27)   today: 2026-08-30
+Registration system running at http://localhost:59628
+Term: First Semester 1448 (2026-27)   today: 2026-08-30
+Registration system running at http://localhost:59630
+Term: First Semester 1448 (2026-27)   today: 2026-08-30
+Registration system running at http://localhost:59632
+Term: First Semester 1448 (2026-27)   today: 2026-08-30
+[36m╷[0m
+[36m├─[0m [36mJUnit Platform Suite[0m [32m✔[0m
+[36m├─[0m [36mJUnit Jupiter[0m [32m✔[0m
+[36m│  ├─[0m [36mEndToEndTest[0m [32m✔[0m
+[36m│  │  ├─[0m [34mTC-E2E-07 R1: the schedule page shows the correct credit limit for a warning stu...[0m [32m✔[0m
+[36m│  │  ├─[0m [31mTC-E2E-01 R1.1: Sara builds a legal schedule of exactly 18 credits through the w...[0m [31m✘[0m [31mexpected: <true> but was: <false>[0m
+[36m│  │  ├─[0m [31mTC-E2E-03 N1: a refusal shown to the student says which requirement was not met[0m [31m✘[0m [31mexpected: <false> but was: <true>[0m
+[36m│  │  ├─[0m [31mTC-E2E-04 N1: a prerequisite refusal in the interface names the missing course[0m [31m✘[0m [31mexpected: <true> but was: <false>[0m
+[36m│  │  ├─[0m [34mTC-E2E-05 R3.3: dropping through the interface updates the seat count shown to s...[0m [32m✔[0m
+[36m│  │  ├─[0m [34mTC-E2E-06 N2: a registration attempt is answered within two seconds[0m [32m✔[0m
+[36m│  │  └─[0m [31mTC-E2E-02 R4.2: touching sections IS1382-01 and IS1341-01 are accepted through t...[0m [31m✘[0m [31mexpected: <true> but was: <false>[0m
+[36m│  └─[0m [36mRegistrationRulesTest[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R1-15 R1.3/R1.4 BVA: 20 credits remaining (114 done) is graduating, limit 21[0m [32m✔[0m
+[36m│     ├─[0m [31mTC-R2-08 R2.1 system: Abdullah (has IS1130, lacks CS1242) cannot register in IS1...[0m [31m✘[0m [31mexpected: <false> but was: <true>[0m
+[36m│     ├─[0m [34mTC-R6-09 R6.2 system: Turki (IS1200 passed with D) may register in IS1200 again[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R7-03 R7.1 system: the refused second section does not enter the schedule[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R2-02 R2.2 BVA: grade D (lowest pass) satisfies a prerequisite[0m [32m✔[0m
+[36m│     ├─[0m [31mTC-R4-09 R4.1 system: IS1382-01 then IS1341-01 (touch at 10:50) are both accepte...[0m [31m✘[0m [31mexpected: <true> but was: <false>[0m
+[36m│     ├─[0m [31mTC-R3-07 R3.1: a registration refused for the credit limit must not consume a se...[0m [31m✘[0m [31mexpected: <3> but was: <5>[0m
+[36m│     ├─[0m [34mTC-R6-06 R6.1 EP: a course never taken is not blocked[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R1-03 R1.1 BVA: 14+3=17 is within the standard limit[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R4-07 R4.2 EP: one session fully inside another conflicts[0m [32m✔[0m
+[36m│     ├─[0m [31mTC-R1-19 R1.2 system: warning student can reach exactly 12 credits[0m [31m✘[0m [31mexpected: <12> but was: <9>[0m
+[36m│     ├─[0m [31mTC-ORD-01 Spec s5: when R1 and R4 are both broken, the credit-limit rule (earlie...[0m [31m✘[0m [31mexpected: <R1-CREDIT-LIMIT> but was: <R4-TIME-CONFLICT>[0m
+[36m│     ├─[0m [34mTC-N1-03 N1: a repeat refusal message names the course and the grade[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R6-04 R6.2 BVA: a course passed with D+ may be repeated[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R5-10 R5.1 system: registering after the add deadline is refused with the win...[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R5-02 R5.1 BVA: add is closed the day before term starts[0m [32m✔[0m
+[36m│     ├─[0m [31mTC-R1-04 R1.2 BVA: 9+3=12 is within the warning limit[0m [31m✘[0m [31mexpected: <false> but was: <true>[0m
+[36m│     ├─[0m [34mTC-R4-11 R4.1: a clash on any one of several meeting slots is detected[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R1-18 R1.1 system: the 19th credit hour is refused for a standard student[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R2-04 R2.1: a prerequisite never taken is not satisfied[0m [32m✔[0m
+[36m│     ├─[0m [31mTC-R4-03 R4.2 BVA: touching in the other order does not conflict[0m [31m✘[0m [31mexpected: <false> but was: <true>[0m
+[36m│     ├─[0m [34mTC-R6-02 R6.1 BVA: a course passed with C (the threshold) may not be repeated[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R2-03 R2.2 BVA: grade F does not satisfy a prerequisite[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R5-09 R5.2: a two-year term still closes the day after its drop deadline[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R2-09 R2.1 system: Abdullah cannot register in IS1474-01 (IS1220 not complete...[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R4-10 R4.1 system: a genuinely clashing section is refused with the timetable...[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R2-06 R2.1: with two prerequisites, passing only the second is not enough[0m [32m✔[0m
+[36m│     ├─[0m [31mTC-R2-05 R2.1: with two prerequisites, passing only the first is not enough[0m [31m✘[0m [31mexpected: <false> but was: <true>[0m
+[36m│     ├─[0m [34mTC-N1-02 N1: a capacity refusal message mentions the section is full[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R6-01 R6.1 BVA: a course passed with B may not be repeated[0m [32m✔[0m
+[36m│     ├─[0m [31mTC-R6-03 R6.1 BVA: a course passed with C+ (better than C) may not be repeated[0m [31m✘[0m [31mexpected: <true> but was: <false>[0m
+[36m│     ├─[0m [34mTC-R7-01 R7.2 system: registering twice in the same section is refused[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R1-16 R1.2/R1.3 ASSUMPTION A-01: warning + graduating student gets 12 (R1.2 p...[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R1-09 R1.3 BVA: 17+3=20 is within the graduating limit[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R2-07 R2.1: with two prerequisites, passing both is accepted[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R1-05 R1.2 BVA: 10+3=13 exceeds the warning limit[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R5-01 R5.1 BVA: add is open on the first day of term[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R4-06 R4.2 EP: identical sessions conflict[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R1-11 R1.2 BVA: GPA exactly 2.00 is not on warning, limit 18[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R1-10 R1.2 BVA: GPA 1.99 is on warning, limit 12[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R3-04 R3.3: a seat freed by a drop can be taken by another student[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R3-03 R3.3: dropping returns the seat immediately[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-N1-01 N1: a prerequisite refusal message names the missing prerequisite[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-N1-04 N1: a duplicate-section refusal tells the student they are already regi...[0m [32m✔[0m
+[36m│     ├─[0m [31mTC-R1-01 R1.1 BVA: 15+3=18 is within the standard limit[0m [31m✘[0m [31mexpected: <false> but was: <true>[0m
+[36m│     ├─[0m [34mTC-R1-14 R1.3/R1.4 BVA: 22 credits remaining (112 done) is not graduating, limit...[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R6-07 R6.1 BVA: A+ is C-or-better and blocked[0m [32m✔[0m
+[36m│     ├─[0m [31mTC-R1-07 R1.3 BVA: 18+3=21 is within the graduating limit[0m [31m✘[0m [31mexpected: <false> but was: <true>[0m
+[36m│     ├─[0m [34mTC-R5-03 R5.1 BVA: add is open on the add deadline itself[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R1-12 R1.2 BVA: GPA 2.01 gets the standard limit 18[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R5-06 R5.2 BVA: drop is closed the day after the drop deadline[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R4-04 R4.2 BVA: a one-minute overlap conflicts[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R7-02 R7.1 system: two sections of the same course are refused (no time clash...[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R4-08 R4.2 EP: far-apart sessions on the same day do not conflict[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R5-05 R5.2 BVA: drop is open on the drop deadline itself[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R1-06 R1.2 BVA: 8+3=11 is within the warning limit[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R4-05 R4.2 BVA: a one-minute gap does not conflict[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R6-05 R6.2 BVA: a course passed with D may be repeated[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R1-13 R1.3/R1.4 BVA: 21 credits remaining (113 done) is graduating, limit 21[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R1-02 R1.1 BVA: 16+3=19 exceeds the standard limit[0m [32m✔[0m
+[36m│     ├─[0m [31mTC-R5-08 R5.2 / Definitions: a term spanning two calendar years keeps drop open ...[0m [31m✘[0m [31mexpected: <true> but was: <false>[0m
+[36m│     ├─[0m [31mTC-R3-06 R3.1: after a refused clash, the last seat is still available to others[0m [31m✘[0m [31mexpected: <true> but was: <false>[0m
+[36m│     ├─[0m [34mTC-R5-04 R5.1 BVA: add is closed the day after the add deadline[0m [32m✔[0m
+[36m│     ├─[0m [31mTC-R4-02 R4.2 BVA: end minute equals start minute (touching) does not conflict[0m [31m✘[0m [31mexpected: <false> but was: <true>[0m
+[36m│     ├─[0m [34mTC-R4-01 R4.2 EP: same times on different days do not conflict[0m [32m✔[0m
+[36m│     ├─[0m [31mTC-R3-05 R3.2: a registration refused for a time clash must not consume a seat[0m [31m✘[0m [31mexpected: <29> but was: <30>[0m
+[36m│     ├─[0m [34mTC-R3-01 R3.1/R3.2 BVA: the last seat (29 of 30 taken) can be taken[0m [32m✔[0m
+[36m│     ├─[0m [31mTC-R1-17 R1.1 system: standard student can build a schedule of exactly 18 credit...[0m [31m✘[0m [31mexpected: <18> but was: <15>[0m
+[36m│     ├─[0m [31mTC-R6-08 R6.1 system: Nawaf (IS1341 passed with C+) is refused IS1341-01 as a re...[0m [31m✘[0m [31mexpected: <R6-REPEAT> but was: <OK>[0m
+[36m│     ├─[0m [34mTC-R2-01 R2.1: no prerequisites means the course is open[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R1-21 R1.3 system: the 22nd credit hour is refused for a graduating student[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R3-02 R3.1/R3.2 BVA: a section with 30 of 30 seats taken refuses the next stu...[0m [32m✔[0m
+[36m│     ├─[0m [34mTC-R5-07 R5.2 BVA: drop is closed the day before term starts[0m [32m✔[0m
+[36m│     ├─[0m [31mTC-R1-20 R1.3 system: graduating student can reach exactly 21 credits[0m [31m✘[0m [31mexpected: <21> but was: <18>[0m
+[36m│     └─[0m [34mTC-R1-08 R1.3 BVA: 19+3=22 exceeds the graduating limit[0m [32m✔[0m
+[36m└─[0m [36mJUnit Vintage[0m [32m✔[0m
+
+Failures (22):
+  JUnit Jupiter:EndToEndTest:TC-E2E-01 R1.1: Sara builds a legal schedule of exactly 18 credits through the web interface
+    MethodSource [className = 'registration.EndToEndTest', methodName = 'saraReachesEighteenCreditsThroughTheInterface', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
+       org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
+       registration.EndToEndTest.saraReachesEighteenCreditsThroughTheInterface(EndToEndTest.java:72)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:EndToEndTest:TC-E2E-03 N1: a refusal shown to the student says which requirement was not met
+    MethodSource [className = 'registration.EndToEndTest', methodName = 'refusalMessageInInterfaceIsSpecific', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+       registration.EndToEndTest.refusalMessageInInterfaceIsSpecific(EndToEndTest.java:84)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:EndToEndTest:TC-E2E-04 N1: a prerequisite refusal in the interface names the missing course
+    MethodSource [className = 'registration.EndToEndTest', methodName = 'prerequisiteRefusalInInterfaceNamesCourse', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
+       org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
+       registration.EndToEndTest.prerequisiteRefusalInInterfaceNamesCourse(EndToEndTest.java:89)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:EndToEndTest:TC-E2E-02 R4.2: touching sections IS1382-01 and IS1341-01 are accepted through the interface
+    MethodSource [className = 'registration.EndToEndTest', methodName = 'touchingSectionsAcceptedThroughTheInterface', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
+       org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
+       registration.EndToEndTest.touchingSectionsAcceptedThroughTheInterface(EndToEndTest.java:78)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R2-08 R2.1 system: Abdullah (has IS1130, lacks CS1242) cannot register in IS1220-01
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'studentMissingSecondPrerequisiteCannotRegisterInSystem', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+       registration.RegistrationRulesTest.studentMissingSecondPrerequisiteCannotRegisterInSystem(RegistrationRulesTest.java:208)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R4-09 R4.1 system: IS1382-01 then IS1341-01 (touch at 10:50) are both accepted
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'touchingSectionsCanBothBeRegisteredInSystem', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
+       org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
+       registration.RegistrationRulesTest.touchingSectionsCanBothBeRegisteredInSystem(RegistrationRulesTest.java:321)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R3-07 R3.1: a registration refused for the credit limit must not consume a seat
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'creditRefusalDoesNotConsumeSeat', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <3> but was: <5>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+       org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+       registration.RegistrationRulesTest.creditRefusalDoesNotConsumeSeat(RegistrationRulesTest.java:269)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R1-19 R1.2 system: warning student can reach exactly 12 credits
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'warningStudentCanReachTwelveCredits', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <12> but was: <9>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+       org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+       registration.RegistrationRulesTest.warningStudentCanReachTwelveCredits(RegistrationRulesTest.java:143)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-ORD-01 Spec s5: when R1 and R4 are both broken, the credit-limit rule (earlier) is reported
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'creditRuleReportedBeforeTimetableRule', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <R1-CREDIT-LIMIT> but was: <R4-TIME-CONFLICT>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+       org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+       registration.RegistrationRulesTest.creditRuleReportedBeforeTimetableRule(RegistrationRulesTest.java:478)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R1-04 R1.2 BVA: 9+3=12 is within the warning limit
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'warningLoadExactlyAtLimitIsAllowed', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+       registration.RegistrationRulesTest.warningLoadExactlyAtLimitIsAllowed(RegistrationRulesTest.java:45)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R4-03 R4.2 BVA: touching in the other order does not conflict
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'touchingSessionsReversedDoNotConflict', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+       registration.RegistrationRulesTest.touchingSessionsReversedDoNotConflict(RegistrationRulesTest.java:290)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R2-05 R2.1: with two prerequisites, passing only the first is not enough
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'onlyFirstOfTwoPrerequisitesPassedIsRefused', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+       registration.RegistrationRulesTest.onlyFirstOfTwoPrerequisitesPassedIsRefused(RegistrationRulesTest.java:190)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R6-03 R6.1 BVA: a course passed with C+ (better than C) may not be repeated
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'passedWithCPlusIsBlocked', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
+       org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
+       registration.RegistrationRulesTest.passedWithCPlusIsBlocked(RegistrationRulesTest.java:411)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R1-01 R1.1 BVA: 15+3=18 is within the standard limit
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'standardLoadExactlyAtLimitIsAllowed', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+       registration.RegistrationRulesTest.standardLoadExactlyAtLimitIsAllowed(RegistrationRulesTest.java:30)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R1-07 R1.3 BVA: 18+3=21 is within the graduating limit
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'graduatingLoadExactlyAtLimitIsAllowed', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+       registration.RegistrationRulesTest.graduatingLoadExactlyAtLimitIsAllowed(RegistrationRulesTest.java:60)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R5-08 R5.2 / Definitions: a term spanning two calendar years keeps drop open in December
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'dropOpenMidTermAcrossYearBoundary', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
+       org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
+       registration.RegistrationRulesTest.dropOpenMidTermAcrossYearBoundary(RegistrationRulesTest.java:381)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R3-06 R3.1: after a refused clash, the last seat is still available to others
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'seatStillAvailableAfterRefusedClash', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
+       org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
+       registration.RegistrationRulesTest.seatStillAvailableAfterRefusedClash(RegistrationRulesTest.java:255)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R4-02 R4.2 BVA: end minute equals start minute (touching) does not conflict
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'touchingSessionsDoNotConflict', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+       registration.RegistrationRulesTest.touchingSessionsDoNotConflict(RegistrationRulesTest.java:285)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R3-05 R3.2: a registration refused for a time clash must not consume a seat
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'refusedRegistrationDoesNotConsumeSeat', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <29> but was: <30>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+       org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+       registration.RegistrationRulesTest.refusedRegistrationDoesNotConsumeSeat(RegistrationRulesTest.java:248)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R1-17 R1.1 system: standard student can build a schedule of exactly 18 credits
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'standardStudentCanReachEighteenCredits', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <18> but was: <15>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+       org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+       registration.RegistrationRulesTest.standardStudentCanReachEighteenCredits(RegistrationRulesTest.java:127)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R6-08 R6.1 system: Nawaf (IS1341 passed with C+) is refused IS1341-01 as a repeat
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'systemRefusesRepeatOfCPlusCourse', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <R6-REPEAT> but was: <OK>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+       org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+       registration.RegistrationRulesTest.systemRefusesRepeatOfCPlusCourse(RegistrationRulesTest.java:436)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:RegistrationRulesTest:TC-R1-20 R1.3 system: graduating student can reach exactly 21 credits
+    MethodSource [className = 'registration.RegistrationRulesTest', methodName = 'graduatingStudentCanReachTwentyOneCredits', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <21> but was: <18>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+       org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+       registration.RegistrationRulesTest.graduatingStudentCanReachTwentyOneCredits(RegistrationRulesTest.java:151)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+Test run finished after 1731 ms
+[         5 containers found      ]
+[         0 containers skipped    ]
+[         5 containers started    ]
+[         0 containers aborted    ]
+[         5 containers successful ]
+[         0 containers failed     ]
+[        82 tests found           ]
+[         0 tests skipped         ]
+[        82 tests started         ]
+[         0 tests aborted         ]
+[        60 tests successful      ]
+[        22 tests failed          ]
+
+
+WARNING: Delegated to the 'execute' command.
+         This behaviour has been deprecated and will be removed in a future release.
+         Please use the 'execute' command directly.
